@@ -1,0 +1,23 @@
+# Specific large archives & builds
+*.zip
+example_core/bin/
+
+# openFrameworks compiled binaries & data
+bin/
+**/bin/*.app/
+**/bin/*_debug.app/
+
+# macOS & Xcode build files
+.DS_Store
+build/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.o
+*.a
+
+# VS Code C++ IntelliSense cache & obj files
+.vscode/
+**/.vscode/
+obj/
+**/obj/

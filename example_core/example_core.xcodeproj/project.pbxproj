@@ -1,0 +1,1515 @@
+{
+	"_OFProjectGeneratorVersion": "0.103.0",
+	"archiveVersion": "1",
+	"classes": {},
+	"objectVersion": "54",
+	"objects": {
+		"00BB7933-70EC-438D-A179-39CA374CB790": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftEaseShader.h",
+			"sourceTree": "<group>"
+		},
+		"00E6C03D-B982-4E1F-BDCC-2DCE02B5F758": {
+			"fileRef": "27AF58ED-533F-4529-AE1C-B96460D2004A",
+			"isa": "PBXBuildFile"
+		},
+		"02B70AD6-8548-4756-855F-522CB90419A1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxGui.h",
+			"sourceTree": "<group>"
+		},
+		"04AE98EA-7786-47B5-A794-50B37E03F1E9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftBridgeShader.h",
+			"sourceTree": "<group>"
+		},
+		"0667EDEF-A4E2-485C-8DFD-B43AC5B49219": {
+			"children": [
+				"E74B1B72-F03E-4576-8081-743FF639786A",
+				"0D83C107-3A3C-4B48-8E7D-4933A0A8331F",
+				"47BEBE8C-5DB3-4596-B69E-DA4FED98DCD8",
+				"3CCDA52D-6B16-49A7-BA96-07575B7DCBF7",
+				"69945B94-B1B0-4CBE-994E-47B5B3F4152B",
+				"453F6CFE-1740-491F-BD86-4DB099BC7F57",
+				"02B70AD6-8548-4756-855F-522CB90419A1",
+				"6F1B2388-990B-47A6-82CF-8E4F10D381F4",
+				"A7F716A8-C926-4B23-8A3B-E1409CD17E6B",
+				"AB07C571-73FA-4C77-A1DD-DA15D48B7C6A",
+				"8F0B36D9-A2A6-4C15-9E3D-6D883EAF8F80",
+				"AD194B6D-DED8-438A-A901-7A39DE079D96",
+				"65E73B9C-372F-4DD8-B57C-1A2203546982",
+				"7FFB97C0-ED14-4065-98CB-EB60EF6D8615",
+				"0A7D9D7A-ED4D-41C2-9732-720F14C24B59",
+				"AE2F3034-747E-4B45-B80F-E587E5F4C4BE",
+				"173130A8-87AD-4B0D-8CFE-295B6AC7BBF5",
+				"D8D6169F-4CAB-4292-A89B-346912400CC9",
+				"EBBD188B-4A25-41A4-82F9-04B659292C9B",
+				"123DB5A2-BEB5-4AE7-B9B3-035118F11BEE",
+				"52E4F314-4B49-4224-B795-AD0AC17BC2B2",
+				"4CF9406C-270D-4503-911C-5C393D11E752"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"07360152-C5BA-4771-B0F4-513A49F3800C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDecayShader.h",
+			"sourceTree": "<group>"
+		},
+		"080FCE00-3CC4-4770-97C8-B3F25AD07467": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftErodeShader.h",
+			"sourceTree": "<group>"
+		},
+		"0A7D9D7A-ED4D-41C2-9732-720F14C24B59": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxPanel.cpp",
+			"sourceTree": "<group>"
+		},
+		"0D83C107-3A3C-4B48-8E7D-4933A0A8331F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxBaseGui.h",
+			"sourceTree": "<group>"
+		},
+		"123DB5A2-BEB5-4AE7-B9B3-035118F11BEE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxSliderGroup.h",
+			"sourceTree": "<group>"
+		},
+		"1410DF18-3520-4569-9F80-A1274CA26010": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVelocityFieldShader.h",
+			"sourceTree": "<group>"
+		},
+		"1448896C-00A1-4A3A-BAA1-9215B229B945": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftMouseShader.h",
+			"sourceTree": "<group>"
+		},
+		"15C6341B-C2F9-40BA-9AEE-06CA3E75E5A4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftTemperatureBridgeFlow.h",
+			"sourceTree": "<group>"
+		},
+		"1634F2AA-885D-46F1-B7D0-DF39C485B582": {
+			"children": [
+				"0667EDEF-A4E2-485C-8DFD-B43AC5B49219"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxGui",
+			"path": "ofxGui",
+			"sourceTree": "<group>"
+		},
+		"16D5CB0C-3AA1-4774-9557-BB4695709108": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftParticleFlow.cpp",
+			"sourceTree": "<group>"
+		},
+		"173130A8-87AD-4B0D-8CFE-295B6AC7BBF5": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxSlider.cpp",
+			"sourceTree": "<group>"
+		},
+		"17884089-91A0-4547-AE9D-FE1EC5F06441": {
+			"fileRef": "47BEBE8C-5DB3-4596-B69E-DA4FED98DCD8",
+			"isa": "PBXBuildFile"
+		},
+		"191CD6FA2847E21E0085CBB6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.entitlements",
+			"path": "of.entitlements",
+			"sourceTree": "<group>"
+		},
+		"191EF70929D778A400F35F26": {
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "openFrameworks",
+			"path": "../../../libs/openFrameworks",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"19B789C429E5AB4A0082E9B8": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputFileListPaths": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"outputFileListPaths": [],
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "\"$OF_PATH/scripts/osx/xcode_project.sh\"\n",
+			"showEnvVarsInLog": "0"
+		},
+		"19FBB211-DF02-4ABB-8F58-3593B2E1AA0B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxFlowTools.h",
+			"sourceTree": "<group>"
+		},
+		"1B2226E5-8BD5-46DF-A2C7-1CBD38E2B8B0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVTFieldShader.h",
+			"sourceTree": "<group>"
+		},
+		"1B4E4B6C-DDC0-4AD3-AC93-C3DADD2BE3DA": {
+			"fileRef": "AA608E86-D336-478F-8FB8-A48611BA162F",
+			"isa": "PBXBuildFile"
+		},
+		"1C95D0FA-8872-45D5-99A1-ED18557F7CB6": {
+			"children": [
+				"22232D7B-00F4-4BB7-880A-3C7FF685F66E",
+				"DFE1B1C1-6F39-46E2-BF9C-D64DCE0D9CF1"
+			],
+			"isa": "PBXGroup",
+			"name": "velocity",
+			"path": "velocity",
+			"sourceTree": "<group>"
+		},
+		"1CC7E0C8-D54A-4451-8E2C-3105B7D6E11F": {
+			"fileRef": "173130A8-87AD-4B0D-8CFE-295B6AC7BBF5",
+			"isa": "PBXBuildFile"
+		},
+		"1DDB8D4C-4C1C-4A83-BC3E-73A2D7845AAB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVelocityBridgeFlow.h",
+			"sourceTree": "<group>"
+		},
+		"22232D7B-00F4-4BB7-880A-3C7FF685F66E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftClampLengthShader.h",
+			"sourceTree": "<group>"
+		},
+		"2239A004-3607-48DF-9A7B-4CF952340FF2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDilateShader.h",
+			"sourceTree": "<group>"
+		},
+		"262551A4-8930-47ED-B3E7-7B35D94CA4D0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualizationVelocityDots.h",
+			"sourceTree": "<group>"
+		},
+		"27AF58ED-533F-4529-AE1C-B96460D2004A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftMouseFlow.cpp",
+			"sourceTree": "<group>"
+		},
+		"27D5E657-8116-46D5-A0E9-F78511E7A61B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftColorizeGradientShader.h",
+			"sourceTree": "<group>"
+		},
+		"2886D386-4DB4-4DC3-8447-EB1E0E0FD472": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSplitVelocityShader.h",
+			"sourceTree": "<group>"
+		},
+		"2900B558-74B6-49B6-9E40-F648F71EEB92": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAdvectShader.h",
+			"sourceTree": "<group>"
+		},
+		"298BBC93-96C8-4937-8726-D6AE05810B3A": {
+			"children": [
+				"F8073E49-D496-4FA5-A834-33B9D99DA49F",
+				"9C73FF87-8210-4FF0-BD87-5404240E94AF",
+				"4A6B89AA-7BA9-40DD-BB9F-21FDB366BCED",
+				"6D8E689B-1E0B-476B-BF25-1D03B73F2539",
+				"BEC63821-8DB6-45F2-BDBB-B5595FE5BD18",
+				"3279B56E-80B3-4189-935B-FA38011EFB14",
+				"2B0D11AA-B49D-4FB9-B679-08554A4025CA",
+				"D95E55E7-8286-496F-B2AD-CB34D75F8F3D"
+			],
+			"isa": "PBXGroup",
+			"name": "color",
+			"path": "color",
+			"sourceTree": "<group>"
+		},
+		"2AE0562D-FEF2-4CE3-BF13-CDAE31457A4D": {
+			"children": [
+				"2900B558-74B6-49B6-9E40-F648F71EEB92",
+				"E6D958CB-5C5B-41C5-9EFF-E93C88FB7C0D",
+				"FF05B964-69F8-4249-8DE5-B7FC93F17CD7",
+				"5D89900B-FDAE-4CA1-9C80-3F26DD8226B4",
+				"A18AC50C-19EC-4E2B-AF01-1DFB8A787325",
+				"7E7E32A9-B3EE-41B3-960F-F777A0544ABA",
+				"8CAA6166-03C4-4259-8283-4D3CD3DE0B9E",
+				"B3808984-1EB9-4C2A-A553-EB3828E423EA",
+				"3512399D-B0FB-4E9C-BAFD-1D243FC07B3D",
+				"A4E14082-2227-4960-9668-913358C9AD95"
+			],
+			"isa": "PBXGroup",
+			"name": "shaders",
+			"path": "shaders",
+			"sourceTree": "<group>"
+		},
+		"2B0D11AA-B49D-4FB9-B679-08554A4025CA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftRGB2LuminanceShader.h",
+			"sourceTree": "<group>"
+		},
+		"2BD4E241-6FCE-484F-9F35-3EAFE49857E2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSplitVelocityFlow.h",
+			"sourceTree": "<group>"
+		},
+		"2DFCCC48-0137-4755-AF93-25429F899AFB": {
+			"children": [
+				"9C53B896-64FD-40D4-BEB2-A275361FB357",
+				"BD1112C6-1C30-44C2-BC4F-E3E82599C36C",
+				"8AAFADBA-E810-4CDF-9CE1-7D3C2534C65A",
+				"15C6341B-C2F9-40BA-9AEE-06CA3E75E5A4",
+				"1DDB8D4C-4C1C-4A83-BC3E-73A2D7845AAB",
+				"948222C3-BA81-4A8C-B6B7-A0C153D74F84"
+			],
+			"isa": "PBXGroup",
+			"name": "bridge",
+			"path": "bridge",
+			"sourceTree": "<group>"
+		},
+		"3279B56E-80B3-4189-935B-FA38011EFB14": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftMonoShader.h",
+			"sourceTree": "<group>"
+		},
+		"330F0529-9398-43F9-B2DD-A00A13C87E39": {
+			"children": [
+				"98CE6138-C303-4F52-A01C-F5CA7BF444BE",
+				"A7A73C0C-D3D6-4CCF-B947-8E769A47E79A",
+				"F371CBE2-36A3-4FB7-91D1-014C9D7452F9",
+				"68E8E744-59FF-45CB-9953-C73D970A30D0",
+				"262551A4-8930-47ED-B3E7-7B35D94CA4D0",
+				"B783CCD7-0B71-436E-BB4D-56A7C81B6DDB",
+				"E0D5F503-84F2-4D10-B8B8-8C5436E7FEE5"
+			],
+			"isa": "PBXGroup",
+			"name": "visualization",
+			"path": "visualization",
+			"sourceTree": "<group>"
+		},
+		"35064CA5-E8C3-408F-B23D-874D9509323A": {
+			"children": [
+				"63CD9FCB-783F-4A8C-ABBC-38910D3346AF",
+				"7E846FF8-D7D8-4A63-B4B8-29B21B145180",
+				"4DEF1466-BD86-4AD4-89C8-1E675C79787B",
+				"9BBE3670-F0A5-4BBB-8B4B-EFA1BC817487",
+				"6396998E-0435-4EE6-A064-56DD1CCA5896"
+			],
+			"isa": "PBXGroup",
+			"name": "average",
+			"path": "average",
+			"sourceTree": "<group>"
+		},
+		"3512399D-B0FB-4E9C-BAFD-1D243FC07B3D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVorticityCurlShader.h",
+			"sourceTree": "<group>"
+		},
+		"37251F99-9624-4BDF-8CBC-8142B24D6C78": {
+			"children": [
+				"27AF58ED-533F-4529-AE1C-B96460D2004A",
+				"AF977064-8576-4BDA-90C4-1A2AE9DC5F33",
+				"1448896C-00A1-4A3A-BAA1-9215B229B945"
+			],
+			"isa": "PBXGroup",
+			"name": "mouse",
+			"path": "mouse",
+			"sourceTree": "<group>"
+		},
+		"3C075904-C7A7-4109-84C8-2C2C37E4DB05": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftOpticalFlowShader.h",
+			"sourceTree": "<group>"
+		},
+		"3CCDA52D-6B16-49A7-BA96-07575B7DCBF7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxButton.h",
+			"sourceTree": "<group>"
+		},
+		"407F0AC5-202B-430D-A299-57A2B520F826": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftTrailShader.h",
+			"sourceTree": "<group>"
+		},
+		"40CFB62E-C014-44A6-95D7-AC6237BFD96A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftGaussianBlurShader.h",
+			"sourceTree": "<group>"
+		},
+		"42E2E31C-CC54-4EC8-B156-43569C91C914": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVelocityDotsShader.h",
+			"sourceTree": "<group>"
+		},
+		"453F6CFE-1740-491F-BD86-4DB099BC7F57": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxColorPicker.h",
+			"sourceTree": "<group>"
+		},
+		"47BEBE8C-5DB3-4596-B69E-DA4FED98DCD8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxButton.cpp",
+			"sourceTree": "<group>"
+		},
+		"4A6B89AA-7BA9-40DD-BB9F-21FDB366BCED": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftEOGShader.h",
+			"sourceTree": "<group>"
+		},
+		"4CF9406C-270D-4503-911C-5C393D11E752": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxToggle.h",
+			"sourceTree": "<group>"
+		},
+		"4DEF1466-BD86-4AD4-89C8-1E675C79787B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftAverageFlowWatcher.cpp",
+			"sourceTree": "<group>"
+		},
+		"52E4F314-4B49-4224-B795-AD0AC17BC2B2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxToggle.cpp",
+			"sourceTree": "<group>"
+		},
+		"5B4EA638-C3A4-4EA5-BB77-85FF203E744A": {
+			"children": [
+				"EFF85F13-2796-449E-A499-992FCE8455C2",
+				"5C2E6081-A39D-4168-89FC-6933E7197A96",
+				"19FBB211-DF02-4ABB-8F58-3593B2E1AA0B"
+			],
+			"isa": "PBXGroup",
+			"name": "src",
+			"path": "src",
+			"sourceTree": "<group>"
+		},
+		"5B4F4636-4B2B-4CC8-BB9A-B28A9F90E2D6": {
+			"fileRef": "85A5A79E-AA51-4C7F-90BB-D37659F82BC6",
+			"isa": "PBXBuildFile"
+		},
+		"5C2E6081-A39D-4168-89FC-6933E7197A96": {
+			"children": [
+				"35064CA5-E8C3-408F-B23D-874D9509323A",
+				"37251F99-9624-4BDF-8CBC-8142B24D6C78",
+				"BCDB1646-1B85-4C24-98D5-0129B4F30A92",
+				"75172E25-6AE0-41E9-8ABE-599C7BF3582A",
+				"C1D7B778-4CD2-485C-ACEF-9EB87B0A1ED5"
+			],
+			"isa": "PBXGroup",
+			"name": "extensions",
+			"path": "extensions",
+			"sourceTree": "<group>"
+		},
+		"5D89900B-FDAE-4CA1-9C80-3F26DD8226B4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDivergenceShader.h",
+			"sourceTree": "<group>"
+		},
+		"60784322-278D-4A7C-90FB-0216396D2A57": {
+			"children": [
+				"40CFB62E-C014-44A6-95D7-AC6237BFD96A",
+				"407F0AC5-202B-430D-A299-57A2B520F826"
+			],
+			"isa": "PBXGroup",
+			"name": "blur",
+			"path": "blur",
+			"sourceTree": "<group>"
+		},
+		"628C8F36-0721-4577-AD76-827F2C08E7A7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSvFromVelocity.h",
+			"sourceTree": "<group>"
+		},
+		"6396998E-0435-4EE6-A064-56DD1CCA5896": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftPixelFlow.h",
+			"sourceTree": "<group>"
+		},
+		"63CD9FCB-783F-4A8C-ABBC-38910D3346AF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftAverageFlow.cpp",
+			"sourceTree": "<group>"
+		},
+		"65E73B9C-372F-4DD8-B57C-1A2203546982": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxLabel.cpp",
+			"sourceTree": "<group>"
+		},
+		"68E8E744-59FF-45CB-9953-C73D970A30D0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualizationTemperatureField.h",
+			"sourceTree": "<group>"
+		},
+		"69945B94-B1B0-4CBE-994E-47B5B3F4152B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxColorPicker.cpp",
+			"sourceTree": "<group>"
+		},
+		"6CEDB725-6A8C-405C-BD82-E80E63EBE378": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftMoveParticleShader.h",
+			"sourceTree": "<group>"
+		},
+		"6D8E689B-1E0B-476B-BF25-1D03B73F2539": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftHSLShader.h",
+			"sourceTree": "<group>"
+		},
+		"6E79DBAB-20A9-40D9-903E-25B4B6E203A7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftToScalarShader.h",
+			"sourceTree": "<group>"
+		},
+		"6F1B2388-990B-47A6-82CF-8E4F10D381F4": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxGuiGroup.cpp",
+			"sourceTree": "<group>"
+		},
+		"709F92BA-C3DE-473F-B65F-5E7FFE066395": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftPressureFieldShader.h",
+			"sourceTree": "<group>"
+		},
+		"73B51374-BD38-4248-85E9-CFF64424138C": {
+			"fileRef": "52E4F314-4B49-4224-B795-AD0AC17BC2B2",
+			"isa": "PBXBuildFile"
+		},
+		"75172E25-6AE0-41E9-8ABE-599C7BF3582A": {
+			"children": [
+				"27D5E657-8116-46D5-A0E9-F78511E7A61B",
+				"776306F8-E5B8-4EB6-AFA9-F9E5A5599342",
+				"D5D15F5C-A855-4B0B-B9F5-4008B3299CD0",
+				"07360152-C5BA-4771-B0F4-513A49F3800C",
+				"2239A004-3607-48DF-9A7B-4CF952340FF2",
+				"00BB7933-70EC-438D-A179-39CA374CB790",
+				"080FCE00-3CC4-4770-97C8-B3F25AD07467",
+				"E4E6D752-8005-4273-B803-9CFD3ED96A7A",
+				"AAEDC0D1-AE85-43E9-A244-5B6C2CAD1E09",
+				"DBA94A14-C4CB-4B03-93DC-1BA3ECB02D01"
+			],
+			"isa": "PBXGroup",
+			"name": "shaders",
+			"path": "shaders",
+			"sourceTree": "<group>"
+		},
+		"776306F8-E5B8-4EB6-AFA9-F9E5A5599342": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftColorizeLuminanceShader.h",
+			"sourceTree": "<group>"
+		},
+		"7977220E-D2B1-4976-9C28-0B7315FBB3CB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftUtil.h",
+			"sourceTree": "<group>"
+		},
+		"7ACEA5B2-F159-472D-A754-FA56B3E76D72": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftOpticalFlow.h",
+			"sourceTree": "<group>"
+		},
+		"7C366688-3EDC-4ED2-A03D-EC9F4869394C": {
+			"fileRef": "E74B1B72-F03E-4576-8081-743FF639786A",
+			"isa": "PBXBuildFile"
+		},
+		"7CC2CFE8-A9FF-4EDA-9CA4-0BFA87EE2A02": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDensityBridgeShader.h",
+			"sourceTree": "<group>"
+		},
+		"7D7C6CA7-90A5-449E-B80D-7A8EBC78B843": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAddMultipliedShader.h",
+			"sourceTree": "<group>"
+		},
+		"7DD3D33F-ADDD-4D48-A5FA-F1622E2EEEEF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftTemperatureBridgeShader.h",
+			"sourceTree": "<group>"
+		},
+		"7E7E32A9-B3EE-41B3-960F-F777A0544ABA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftJacobiDiffusionShader.h",
+			"sourceTree": "<group>"
+		},
+		"7E846FF8-D7D8-4A63-B4B8-29B21B145180": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAverageFlow.h",
+			"sourceTree": "<group>"
+		},
+		"7EB84DE5-B9E8-4CD6-8D62-B62E167BD06D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAddBooleanShader.h",
+			"sourceTree": "<group>"
+		},
+		"7FFB97C0-ED14-4065-98CB-EB60EF6D8615": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxLabel.h",
+			"sourceTree": "<group>"
+		},
+		"858C38C5-4D06-488A-967B-27FCB5F84DE8": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftPingPongFbo.h",
+			"sourceTree": "<group>"
+		},
+		"85A5A79E-AA51-4C7F-90BB-D37659F82BC6": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftFlow.cpp",
+			"sourceTree": "<group>"
+		},
+		"873AF67D-C354-472D-BE31-E267CECF3467": {
+			"fileRef": "6F1B2388-990B-47A6-82CF-8E4F10D381F4",
+			"isa": "PBXBuildFile"
+		},
+		"8AAFADBA-E810-4CDF-9CE1-7D3C2534C65A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDensityBridgeFlow.h",
+			"sourceTree": "<group>"
+		},
+		"8CAA6166-03C4-4259-8283-4D3CD3DE0B9E": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftJacobiPressureShader.h",
+			"sourceTree": "<group>"
+		},
+		"8E634242-6AD0-42B9-BEBC-D9E31798454D": {
+			"fileRef": "16D5CB0C-3AA1-4774-9557-BB4695709108",
+			"isa": "PBXBuildFile"
+		},
+		"8F0B36D9-A2A6-4C15-9E3D-6D883EAF8F80": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxInputField.cpp",
+			"sourceTree": "<group>"
+		},
+		"948222C3-BA81-4A8C-B6B7-A0C153D74F84": {
+			"children": [
+				"04AE98EA-7786-47B5-A794-50B37E03F1E9",
+				"7CC2CFE8-A9FF-4EDA-9CA4-0BFA87EE2A02",
+				"7DD3D33F-ADDD-4D48-A5FA-F1622E2EEEEF"
+			],
+			"isa": "PBXGroup",
+			"name": "shaders",
+			"path": "shaders",
+			"sourceTree": "<group>"
+		},
+		"98CE6138-C303-4F52-A01C-F5CA7BF444BE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualization.h",
+			"sourceTree": "<group>"
+		},
+		"99552BA6-D4B4-4F3A-B9B2-97151FB12F1C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSvFieldShader.h",
+			"sourceTree": "<group>"
+		},
+		"9BBE3670-F0A5-4BBB-8B4B-EFA1BC817487": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAverageFlowWatcher.h",
+			"sourceTree": "<group>"
+		},
+		"9C53B896-64FD-40D4-BEB2-A275361FB357": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftBridgeFlow.h",
+			"sourceTree": "<group>"
+		},
+		"9C73FF87-8210-4FF0-BD87-5404240E94AF": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDarkenShader.h",
+			"sourceTree": "<group>"
+		},
+		"9F37C418-9D2E-4885-B50A-5D659412AC90": {
+			"fileRef": "4DEF1466-BD86-4AD4-89C8-1E675C79787B",
+			"isa": "PBXBuildFile"
+		},
+		"A11FB054-9724-4058-947C-73F90FB2283D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDrawParticleShader.h",
+			"sourceTree": "<group>"
+		},
+		"A18AC50C-19EC-4E2B-AF01-1DFB8A787325": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftGradientShader.h",
+			"sourceTree": "<group>"
+		},
+		"A4E14082-2227-4960-9668-913358C9AD95": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVorticityForceShader.h",
+			"sourceTree": "<group>"
+		},
+		"A7A73C0C-D3D6-4CCF-B947-8E769A47E79A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualizationField.h",
+			"sourceTree": "<group>"
+		},
+		"A7F716A8-C926-4B23-8A3B-E1409CD17E6B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxGuiGroup.h",
+			"sourceTree": "<group>"
+		},
+		"AA608E86-D336-478F-8FB8-A48611BA162F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftFluidFlow.cpp",
+			"sourceTree": "<group>"
+		},
+		"AAEDC0D1-AE85-43E9-A244-5B6C2CAD1E09": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftNormalizationShader.h",
+			"sourceTree": "<group>"
+		},
+		"AB07C571-73FA-4C77-A1DD-DA15D48B7C6A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxGuiUtils.h",
+			"sourceTree": "<group>"
+		},
+		"ABE69714-5BE5-44DE-81C1-316DED771ED7": {
+			"fileRef": "EBBD188B-4A25-41A4-82F9-04B659292C9B",
+			"isa": "PBXBuildFile"
+		},
+		"AD194B6D-DED8-438A-A901-7A39DE079D96": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxInputField.h",
+			"sourceTree": "<group>"
+		},
+		"AE2F3034-747E-4B45-B80F-E587E5F4C4BE": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxPanel.h",
+			"sourceTree": "<group>"
+		},
+		"AF977064-8576-4BDA-90C4-1A2AE9DC5F33": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftMouseFlow.h",
+			"sourceTree": "<group>"
+		},
+		"B3808984-1EB9-4C2A-A553-EB3828E423EA": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftObstacleOffsetShader.h",
+			"sourceTree": "<group>"
+		},
+		"B5AE6E9E-9E01-441E-ADBE-1E2AB0023669": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftShader.h",
+			"sourceTree": "<group>"
+		},
+		"B783CCD7-0B71-436E-BB4D-56A7C81B6DDB": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualizationVelocityField.h",
+			"sourceTree": "<group>"
+		},
+		"B791BCA2-F9A1-4893-B1AC-B0D08B06467D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "folder",
+			"name": "data",
+			"path": "bin/data",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"B8273702-3DEA-4114-BA2B-854940C425E0": {
+			"children": [
+				"7EB84DE5-B9E8-4CD6-8D62-B62E167BD06D",
+				"7D7C6CA7-90A5-449E-B80D-7A8EBC78B843",
+				"D258E484-71B9-46FF-AA68-1CD9391E4C2F"
+			],
+			"isa": "PBXGroup",
+			"name": "blend",
+			"path": "blend",
+			"sourceTree": "<group>"
+		},
+		"B9612FBB-A036-4ADA-8554-6FED1A630C57": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftInitPositionShader.h",
+			"sourceTree": "<group>"
+		},
+		"BA62B978-B346-4F11-97B3-B506507F2E1C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSvVisualizationField.h",
+			"sourceTree": "<group>"
+		},
+		"BAC1723E-E3E9-459E-8E13-25CAF54FAEEC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftParticleFlow.h",
+			"sourceTree": "<group>"
+		},
+		"BB4B014C10F69532006C3DED": {
+			"children": [
+				"E58466DE-9F26-4952-84AC-6F0CDBA259E5",
+				"1634F2AA-885D-46F1-B7D0-DF39C485B582"
+			],
+			"isa": "PBXGroup",
+			"name": "addons",
+			"path": "../../../addons",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"BCDB1646-1B85-4C24-98D5-0129B4F30A92": {
+			"children": [
+				"E3C3ECA0-2F9D-45BA-8704-70B42C9EF807",
+				"A11FB054-9724-4058-947C-73F90FB2283D",
+				"B9612FBB-A036-4ADA-8554-6FED1A630C57",
+				"6CEDB725-6A8C-405C-BD82-E80E63EBE378",
+				"16D5CB0C-3AA1-4774-9557-BB4695709108",
+				"BAC1723E-E3E9-459E-8E13-25CAF54FAEEC"
+			],
+			"isa": "PBXGroup",
+			"name": "particles",
+			"path": "particles",
+			"sourceTree": "<group>"
+		},
+		"BD1112C6-1C30-44C2-BC4F-E3E82599C36C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftCombinedBridgeFlow.h",
+			"sourceTree": "<group>"
+		},
+		"BDE6BB94-5BF8-4162-B0C6-F9D29173C8DF": {
+			"fileRef": "65E73B9C-372F-4DD8-B57C-1A2203546982",
+			"isa": "PBXBuildFile"
+		},
+		"BEC63821-8DB6-45F2-BDBB-B5595FE5BD18": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftHSVShader.h",
+			"sourceTree": "<group>"
+		},
+		"C1D7B778-4CD2-485C-ACEF-9EB87B0A1ED5": {
+			"children": [
+				"2BD4E241-6FCE-484F-9F35-3EAFE49857E2",
+				"2886D386-4DB4-4DC3-8447-EB1E0E0FD472",
+				"99552BA6-D4B4-4F3A-B9B2-97151FB12F1C",
+				"628C8F36-0721-4577-AD76-827F2C08E7A7",
+				"D493C37B-95FA-413E-A08E-A0DB0904B52A",
+				"F07882AF-8076-426D-9996-9A5B596E4FDD",
+				"BA62B978-B346-4F11-97B3-B506507F2E1C"
+			],
+			"isa": "PBXGroup",
+			"name": "splitvelocity",
+			"path": "splitvelocity",
+			"sourceTree": "<group>"
+		},
+		"C6B327B3-EF1F-4EE8-9AA6-019ACF11A309": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftFlow.h",
+			"sourceTree": "<group>"
+		},
+		"C6CFD3BD-57D2-4CE9-8710-C439F748F5E9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ftUtil.cpp",
+			"sourceTree": "<group>"
+		},
+		"C8CCCAA4-9973-4461-867F-D6661C34E2D5": {
+			"fileRef": "0A7D9D7A-ED4D-41C2-9732-720F14C24B59",
+			"isa": "PBXBuildFile"
+		},
+		"C9825156-FC07-4C18-AEFB-793985B4B5DC": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftFluidFlow.h",
+			"sourceTree": "<group>"
+		},
+		"D1EC3AF8-541A-47F7-8446-23C5518BAF25": {
+			"fileRef": "69945B94-B1B0-4CBE-994E-47B5B3F4152B",
+			"isa": "PBXBuildFile"
+		},
+		"D258E484-71B9-46FF-AA68-1CD9391E4C2F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAddWeightedShader.h",
+			"sourceTree": "<group>"
+		},
+		"D493C37B-95FA-413E-A08E-A0DB0904B52A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSvToScalarShader.h",
+			"sourceTree": "<group>"
+		},
+		"D5D15F5C-A855-4B0B-B9F5-4008B3299CD0": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftColorizeVelocityShader.h",
+			"sourceTree": "<group>"
+		},
+		"D8D6169F-4CAB-4292-A89B-346912400CC9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ofxSlider.h",
+			"sourceTree": "<group>"
+		},
+		"D95E55E7-8286-496F-B2AD-CB34D75F8F3D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftRed2LuminanceShader.h",
+			"sourceTree": "<group>"
+		},
+		"D9BC076E-E176-43ED-9E5B-B97579681757": {
+			"fileRef": "C6CFD3BD-57D2-4CE9-8710-C439F748F5E9",
+			"isa": "PBXBuildFile"
+		},
+		"DBA94A14-C4CB-4B03-93DC-1BA3ECB02D01": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftTimeBlurShader.h",
+			"sourceTree": "<group>"
+		},
+		"DFE1B1C1-6F39-46E2-BF9C-D64DCE0D9CF1": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftMultiplyForceShader.h",
+			"sourceTree": "<group>"
+		},
+		"E0D5F503-84F2-4D10-B8B8-8C5436E7FEE5": {
+			"children": [
+				"709F92BA-C3DE-473F-B65F-5E7FFE066395",
+				"E8A88E4A-EC07-4C34-8352-C2958DD09F68",
+				"6E79DBAB-20A9-40D9-903E-25B4B6E203A7",
+				"1B2226E5-8BD5-46DF-A2C7-1CBD38E2B8B0",
+				"42E2E31C-CC54-4EC8-B156-43569C91C914",
+				"1410DF18-3520-4569-9F80-A1274CA26010"
+			],
+			"isa": "PBXGroup",
+			"name": "shaders",
+			"path": "shaders",
+			"sourceTree": "<group>"
+		},
+		"E3C3ECA0-2F9D-45BA-8704-70B42C9EF807": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftAgeLifespanMassSizeParticleShader.h",
+			"sourceTree": "<group>"
+		},
+		"E42962A92163ECCD00A6A9E2": {
+			"alwaysOutOfDate": "1",
+			"buildActionMask": "2147483647",
+			"files": [],
+			"inputPaths": [],
+			"isa": "PBXShellScriptBuildPhase",
+			"name": "Run Script — Compile OF",
+			"outputPaths": [],
+			"runOnlyForDeploymentPostprocessing": "0",
+			"shellPath": "/bin/sh",
+			"shellScript": "$OF_CORE_BUILD_COMMAND\n",
+			"showEnvVarsInLog": "0"
+		},
+		"E4A5B60F29BAAAE400C2D356": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "6",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B4A0A3A1720003C02F2": {
+			"children": [
+				"191CD6FA2847E21E0085CBB6",
+				"E4B6FCAD0C3E899E008CF71C",
+				"E4EB6923138AFD0F00A09F29",
+				"E4B69E1C0A3A1BDC003C02F2",
+				"191EF70929D778A400F35F26",
+				"BB4B014C10F69532006C3DED",
+				"E4B69B5B0A3A1756003C02F2",
+				"B791BCA2-F9A1-4893-B1AC-B0D08B06467D"
+			],
+			"isa": "PBXGroup",
+			"sourceTree": "<group>"
+		},
+		"E4B69B4C0A3A1720003C02F2": {
+			"attributes": {
+				"BuildIndependentTargetsInParallel": "YES",
+				"LastUpgradeCheck": "1540"
+			},
+			"buildConfigurationList": "E4B69B4D0A3A1720003C02F2",
+			"compatibilityVersion": "Xcode 3.2",
+			"developmentRegion": "en",
+			"hasScannedForEncodings": "0",
+			"isa": "PBXProject",
+			"knownRegions": [
+				"en",
+				"Base"
+			],
+			"mainGroup": "E4B69B4A0A3A1720003C02F2",
+			"productRefGroup": "E4B69B4A0A3A1720003C02F2",
+			"projectDirPath": "",
+			"projectRoot": "",
+			"targets": [
+				"E4B69B5A0A3A1756003C02F2"
+			]
+		},
+		"E4B69B4D0A3A1720003C02F2": {
+			"buildConfigurations": [
+				"E4B69B4E0A3A1720003C02F2",
+				"E4B69B4F0A3A1720003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B4E0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "NO",
+				"ENABLE_TESTABILITY": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "0",
+				"GCC_WARN_UNUSED_VARIABLE": "NO",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B4F0A3A1720003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"CODE_SIGN_ENTITLEMENTS": "of.entitlements",
+				"COPY_PHASE_STRIP": "YES",
+				"GCC_OPTIMIZATION_LEVEL": "3",
+				"GCC_UNROLL_LOOPS": "YES",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src"
+				],
+				"OTHER_CPLUSPLUSFLAGS": "-D__MACOSX_CORE__"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69B580A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [
+				"E4B69E200A3A1BDC003C02F2",
+				"E4B69E210A3A1BDC003C02F2",
+				"1B4E4B6C-DDC0-4AD3-AC93-C3DADD2BE3DA",
+				"5B4F4636-4B2B-4CC8-BB9A-B28A9F90E2D6",
+				"D9BC076E-E176-43ED-9E5B-B97579681757",
+				"EF54AEC6-221F-499F-B4F9-5B4751926558",
+				"9F37C418-9D2E-4885-B50A-5D659412AC90",
+				"00E6C03D-B982-4E1F-BDCC-2DCE02B5F758",
+				"8E634242-6AD0-42B9-BEBC-D9E31798454D",
+				"7C366688-3EDC-4ED2-A03D-EC9F4869394C",
+				"17884089-91A0-4547-AE9D-FE1EC5F06441",
+				"D1EC3AF8-541A-47F7-8446-23C5518BAF25",
+				"873AF67D-C354-472D-BE31-E267CECF3467",
+				"F7093F18-A842-42BC-A296-1005852561F8",
+				"BDE6BB94-5BF8-4162-B0C6-F9D29173C8DF",
+				"C8CCCAA4-9973-4461-867F-D6661C34E2D5",
+				"1CC7E0C8-D54A-4451-8E2C-3105B7D6E11F",
+				"ABE69714-5BE5-44DE-81C1-316DED771ED7",
+				"73B51374-BD38-4248-85E9-CFF64424138C"
+			],
+			"isa": "PBXSourcesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B590A3A1756003C02F2": {
+			"buildActionMask": "2147483647",
+			"files": [],
+			"isa": "PBXFrameworksBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4B69B5A0A3A1756003C02F2": {
+			"buildConfigurationList": "E4B69B5F0A3A1757003C02F2",
+			"buildPhases": [
+				"E42962A92163ECCD00A6A9E2",
+				"E4B69B580A3A1756003C02F2",
+				"E4B69B590A3A1756003C02F2",
+				"E4C2427710CC5ABF004149E2",
+				"E4A5B60F29BAAAE400C2D356",
+				"19B789C429E5AB4A0082E9B8"
+			],
+			"buildRules": [],
+			"dependencies": [],
+			"isa": "PBXNativeTarget",
+			"name": "example_core",
+			"productName": "myOFApp",
+			"productReference": "E4B69B5B0A3A1756003C02F2",
+			"productType": "com.apple.product-type.application"
+		},
+		"E4B69B5B0A3A1756003C02F2": {
+			"explicitFileType": "wrapper.application",
+			"includeInIndex": "0",
+			"isa": "PBXFileReference",
+			"path": "example_coreDebug.app",
+			"sourceTree": "BUILT_PRODUCTS_DIR"
+		},
+		"E4B69B5F0A3A1757003C02F2": {
+			"buildConfigurations": [
+				"E4B69B600A3A1757003C02F2",
+				"E4B69B610A3A1757003C02F2"
+			],
+			"defaultConfigurationIsVisible": "0",
+			"defaultConfigurationName": "Release",
+			"isa": "XCConfigurationList"
+		},
+		"E4B69B600A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "NO",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"GCC_DYNAMIC_NO_PIC": "NO",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"src",
+					"../src",
+					"../src/core",
+					"../src/core/bridge",
+					"../src/core/bridge/shaders",
+					"../src/core/fluid",
+					"../src/core/fluid/shaders",
+					"../src/core/opticalflow",
+					"../src/core/shaders",
+					"../src/core/shaders/blend",
+					"../src/core/shaders/blur",
+					"../src/core/shaders/color",
+					"../src/core/shaders/velocity",
+					"../src/core/visualization",
+					"../src/core/visualization/shaders",
+					"../src/extensions",
+					"../src/extensions/average",
+					"../src/extensions/mouse",
+					"../src/extensions/particles",
+					"../src/extensions/shaders",
+					"../src/extensions/splitvelocity",
+					"../../ofxGui/src"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_DEBUG)"
+				]
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Debug"
+		},
+		"E4B69B610A3A1757003C02F2": {
+			"baseConfigurationReference": "E4EB6923138AFD0F00A09F29",
+			"buildSettings": {
+				"ARCHS": "$(ARCHS_STANDARD)",
+				"COPY_PHASE_STRIP": "YES",
+				"FRAMEWORK_SEARCH_PATHS": "$(inherited)",
+				"HEADER_SEARCH_PATHS": [
+					"$(OF_CORE_HEADERS)",
+					"src",
+					"src",
+					"../src",
+					"../src/core",
+					"../src/core/bridge",
+					"../src/core/bridge/shaders",
+					"../src/core/fluid",
+					"../src/core/fluid/shaders",
+					"../src/core/opticalflow",
+					"../src/core/shaders",
+					"../src/core/shaders/blend",
+					"../src/core/shaders/blur",
+					"../src/core/shaders/color",
+					"../src/core/shaders/velocity",
+					"../src/core/visualization",
+					"../src/core/visualization/shaders",
+					"../src/extensions",
+					"../src/extensions/average",
+					"../src/extensions/mouse",
+					"../src/extensions/particles",
+					"../src/extensions/shaders",
+					"../src/extensions/splitvelocity",
+					"../../ofxGui/src"
+				],
+				"LIBRARY_SEARCH_PATHS": "$(inherited)",
+				"OTHER_LDFLAGS": [
+					"$(OF_CORE_LIBS)",
+					"$(OF_CORE_FRAMEWORKS)",
+					"$(LIB_OF_RELEASE)"
+				],
+				"baseConfigurationReference": "E4EB6923138AFD0F00A09F29"
+			},
+			"isa": "XCBuildConfiguration",
+			"name": "Release"
+		},
+		"E4B69E1C0A3A1BDC003C02F2": {
+			"children": [
+				"E4B69E1D0A3A1BDC003C02F2",
+				"E4B69E1E0A3A1BDC003C02F2",
+				"E4B69E1F0A3A1BDC003C02F2"
+			],
+			"isa": "PBXGroup",
+			"path": "src",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1D0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "main.cpp",
+			"path": "src/main.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1E0A3A1BDC003C02F2": {
+			"explicitFileType": "sourcecode.cpp.cpp",
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"name": "ofApp.cpp",
+			"path": "src/ofApp.cpp",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E1F0A3A1BDC003C02F2": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.c.h",
+			"name": "ofApp.h",
+			"path": "src/ofApp.h",
+			"sourceTree": "SOURCE_ROOT"
+		},
+		"E4B69E200A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1D0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B69E210A3A1BDC003C02F2": {
+			"fileRef": "E4B69E1E0A3A1BDC003C02F2",
+			"isa": "PBXBuildFile"
+		},
+		"E4B6FCAD0C3E899E008CF71C": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.plist.xml",
+			"path": "openFrameworks-Info.plist",
+			"sourceTree": "<group>"
+		},
+		"E4C2427710CC5ABF004149E2": {
+			"buildActionMask": "2147483647",
+			"dstPath": "",
+			"dstSubfolderSpec": "10",
+			"files": [],
+			"isa": "PBXCopyFilesBuildPhase",
+			"runOnlyForDeploymentPostprocessing": "0"
+		},
+		"E4E6D752-8005-4273-B803-9CFD3ED96A7A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftInverseWarpShader.h",
+			"sourceTree": "<group>"
+		},
+		"E4EB6923138AFD0F00A09F29": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "text.xcconfig",
+			"path": "Project.xcconfig",
+			"sourceTree": "<group>"
+		},
+		"E58466DE-9F26-4952-84AC-6F0CDBA259E5": {
+			"children": [
+				"5B4EA638-C3A4-4EA5-BB77-85FF203E744A"
+			],
+			"isa": "PBXGroup",
+			"name": "ofxFlowTools",
+			"path": "ofxFlowTools",
+			"sourceTree": "<group>"
+		},
+		"E6D958CB-5C5B-41C5-9EFF-E93C88FB7C0D": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftBuoyancyShader.h",
+			"sourceTree": "<group>"
+		},
+		"E74B1B72-F03E-4576-8081-743FF639786A": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxBaseGui.cpp",
+			"sourceTree": "<group>"
+		},
+		"E8A88E4A-EC07-4C34-8352-C2958DD09F68": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftTemperatureFieldShader.h",
+			"sourceTree": "<group>"
+		},
+		"EBBD188B-4A25-41A4-82F9-04B659292C9B": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.cpp",
+			"name": "ofxSliderGroup.cpp",
+			"sourceTree": "<group>"
+		},
+		"EF54AEC6-221F-499F-B4F9-5B4751926558": {
+			"fileRef": "63CD9FCB-783F-4A8C-ABBC-38910D3346AF",
+			"isa": "PBXBuildFile"
+		},
+		"EFF85F13-2796-449E-A499-992FCE8455C2": {
+			"children": [
+				"2DFCCC48-0137-4755-AF93-25429F899AFB",
+				"F0DA4AAE-C733-42CC-BA11-F61F42BF886F",
+				"85A5A79E-AA51-4C7F-90BB-D37659F82BC6",
+				"C6B327B3-EF1F-4EE8-9AA6-019ACF11A309",
+				"858C38C5-4D06-488A-967B-27FCB5F84DE8",
+				"B5AE6E9E-9E01-441E-ADBE-1E2AB0023669",
+				"C6CFD3BD-57D2-4CE9-8710-C439F748F5E9",
+				"7977220E-D2B1-4976-9C28-0B7315FBB3CB",
+				"F2B2D638-F4ED-4061-A793-181B658B0660",
+				"FAC2BDC2-93F2-4C16-B383-40FD349360E7",
+				"330F0529-9398-43F9-B2DD-A00A13C87E39"
+			],
+			"isa": "PBXGroup",
+			"name": "core",
+			"path": "core",
+			"sourceTree": "<group>"
+		},
+		"F07882AF-8076-426D-9996-9A5B596E4FDD": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftSvVisualization.h",
+			"sourceTree": "<group>"
+		},
+		"F0DA4AAE-C733-42CC-BA11-F61F42BF886F": {
+			"children": [
+				"AA608E86-D336-478F-8FB8-A48611BA162F",
+				"C9825156-FC07-4C18-AEFB-793985B4B5DC",
+				"2AE0562D-FEF2-4CE3-BF13-CDAE31457A4D"
+			],
+			"isa": "PBXGroup",
+			"name": "fluid",
+			"path": "fluid",
+			"sourceTree": "<group>"
+		},
+		"F2B2D638-F4ED-4061-A793-181B658B0660": {
+			"children": [
+				"7ACEA5B2-F159-472D-A754-FA56B3E76D72",
+				"3C075904-C7A7-4109-84C8-2C2C37E4DB05"
+			],
+			"isa": "PBXGroup",
+			"name": "opticalflow",
+			"path": "opticalflow",
+			"sourceTree": "<group>"
+		},
+		"F371CBE2-36A3-4FB7-91D1-014C9D7452F9": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftVisualizationPressureField.h",
+			"sourceTree": "<group>"
+		},
+		"F7093F18-A842-42BC-A296-1005852561F8": {
+			"fileRef": "8F0B36D9-A2A6-4C15-9E3D-6D883EAF8F80",
+			"isa": "PBXBuildFile"
+		},
+		"F8073E49-D496-4FA5-A834-33B9D99DA49F": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftBCShader.h",
+			"sourceTree": "<group>"
+		},
+		"FAC2BDC2-93F2-4C16-B383-40FD349360E7": {
+			"children": [
+				"B8273702-3DEA-4114-BA2B-854940C425E0",
+				"60784322-278D-4A7C-90FB-0216396D2A57",
+				"298BBC93-96C8-4937-8726-D6AE05810B3A",
+				"1C95D0FA-8872-45D5-99A1-ED18557F7CB6"
+			],
+			"isa": "PBXGroup",
+			"name": "shaders",
+			"path": "shaders",
+			"sourceTree": "<group>"
+		},
+		"FF05B964-69F8-4249-8DE5-B7FC93F17CD7": {
+			"fileEncoding": "4",
+			"isa": "PBXFileReference",
+			"lastKnownFileType": "sourcecode.cpp.h",
+			"name": "ftDiffuseShader.h",
+			"sourceTree": "<group>"
+		}
+	},
+	"rootObject": "E4B69B4C0A3A1720003C02F2"
+}
