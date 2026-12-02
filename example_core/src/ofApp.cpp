@@ -9,8 +9,8 @@ void ofApp::setup(){
 	densityHeight = 720;
 	simulationWidth = densityWidth / 2; // half res for fluids physics on gpu
 	simulationHeight = densityHeight / 2;
-	flowWidth = 128; // cpu wind grid
-	flowHeight = 72;
+	flowWidth = 256;   // wind grid res
+	flowHeight = 144;
 	windowWidth = ofGetWindowWidth();
 	windowHeight = ofGetWindowHeight();
 
@@ -18,8 +18,10 @@ void ofApp::setup(){
 	fluidFlow.setup(simulationWidth, simulationHeight, densityWidth, densityHeight);
 
 	// disable smoke buoyancy
-	fluidFlow.setBuoyancySigma(0.0f);
-	fluidFlow.setBuoyancyWeight(0.0f);
+	fluidFlow.setBuoyancySigma(0.0);
+	fluidFlow.setBuoyancyWeight(0.0);
+	fluidFlow.setVorticity(2.5);        // creates tight curled vortices
+	fluidFlow.setViscosityVel(0.0001);  // keeps swirls crispy ?
 
 	// initialize frame buffer object w 16-bit float for higher precision
 	densityFbo.allocate(densityWidth, densityHeight, GL_RGBA16F);
@@ -40,65 +42,63 @@ void ofApp::setup(){
 }
 
 //--------------------------------------------------------------
-void ofApp::update(){
+void ofApp::update() {
 
 	// estimate current frame duration (1.0 / fps) and total elapsed time 
-	float dt = 1.0f / 60.0;
+	float dt = 1.0 / 60.0;
 	float t  = ofGetElapsedTimef();
 
-	micAvg = ofLerp(micAvg, micRaw, 0.01f); // moves average closer to raw mic input by 1% per frame
+	micAvg = ofLerp(micAvg, micRaw, 0.01); // moves average closer to raw mic input by 1% per frame
 	float ratio = micRaw / std::max(micAvg, 0.002f); // compare current loudness against room average 
-	float audio = ofClamp((ratio - 1.15f) * 1.5, 0.0f, 1.0f); // ignore ambient noise changes below 1.15x, boosts, maps to 0.0 to 1.0
+	float audio = ofClamp((ratio - 1.15) * 1.5, 0.0, 2.0); // boosts, map to 0.0 to 2.0
 
 	// map audio into simulation
-	float densityScale = 0.012f + audio * 0.020f; // update colors/streaks
-	float noiseScale = 0.03f;
-	float noiseSpeed = 0.06f;
-	float forceScale = 0.65f + audio * 3.0f; // affects Wind X and Wind Y of the wind grid
-	
-	// for debugging
+	float densityScale = 0.011 + audio * 0.012;
+	float noiseScale   = 0.055;                
+	float noiseSpeed   = 0.05;
+	float forceScale   = 0.55 + audio * 2.2;
+
+	// debugging
 	// ofSetWindowTitle("raw:" + ofToString(micRaw, 4) + " avg:" + ofToString(micAvg, 4) + " audio:" + ofToString(audio, 2));
 
-	// color pallete
-	static const ofColor palette[7] = {
-		ofColor(246, 229, 198),
-		ofColor(218, 160, 88),
-		ofColor(188, 92, 50),
-		ofColor(145, 56, 38),
-		ofColor(90, 155, 210),
-		ofColor(54, 35, 28),
-		ofColor(75, 130, 185),
+	static const ofColor palette[6] = { // rgb
+		ofColor(246, 236, 208),
+		ofColor(4,   24,  98),  
+		ofColor(20,  165, 224), 
+		ofColor(12,  74,  178), 
+		ofColor(0,   118, 168), 
+		ofColor(6,   42,  126)  
 	};
 
-	// color emitter
+	// 1) color emitter ---------------------------------------------------------------------
 	densityFbo.begin();
 	ofPushStyle();
 	ofClear(0, 0, 0, 0);
-	ofEnableBlendMode(OF_BLENDMODE_DISABLED);
+    ofEnableBlendMode(OF_BLENDMODE_DISABLED);
 
 	// draw 30 horizontal bands
 	const int count = 30;
 	for (int i = 0; i < count; i++) {
 		// sample noise and maps it to left/right edges of screen on a different path
-		float x = ofMap(ofNoise(t * 0.05f + i * 13.7f), 0.2f, 0.8f, -100.0f, densityWidth + 100.0f);
+		float x = ofMap(ofNoise(t * 0.05 + i * 13.7), 0.2, 0.8, -100.0, densityWidth + 100.0);
 		// spaces bands evenly from top to bottom and then add random offset
-		float y = ((i + 0.5f) / count) * densityHeight + ofSignedNoise(t * 0.06f + i * 7.3f) * 45.0f;
+		float y = ((i + 0.5) / count) * densityHeight + ofSignedNoise(t * 0.06 + i * 7.3) * 50.0;
 
-		float w = 140.0f + ofNoise(t * 0.04f + i * 3.1f) * 180.0f;
-		float h = 10.0f + ofNoise(t * 0.04f + i * 5.9f) * 28.0f;
+		float w = 140.0 + ofNoise(t * 0.04 + i * 3.1) * 180.0;
+		float h = 10.0 + ofNoise(t * 0.04 + i * 5.9) * 28.0;
 
 		const ofColor& c = palette[i % 7];
 		float streakScale = densityScale; // scaled by audio gain
 
 		// choose only certain streaks (Every 7th) to brighten & narrow on loud peaks
-		if (i % 7 == 0 && audio > 0.35f) {
-			float peak = (audio - 0.35f) / 0.65f; // if audio gain passses 35%
-			streakScale += peak * peak * 0.045f; // sharp highlight without flooding
+		if ((i % 7 == 0  || i % 3 == 0) && audio > 0.25) {
+			float peak = (audio - 0.35) / 0.65; // if audio gain passses 35%
+			streakScale += peak * peak * 0.04; // sharp highlight without flooding 
 			h *= 0.4f;                           // thin ribbon
 		}
-		ofSetColor(ofFloatColor((c.r / 255.0f) * streakScale,
-		                        (c.g / 255.0f) * streakScale,
-		                        (c.b / 255.0f) * streakScale,
+		ofSetColor(ofFloatColor((c.r / 255.0) * streakScale,
+		                        (c.g / 255.0) * streakScale,
+		                        (c.b / 255.0) * streakScale,
 		                        streakScale));
 		ofDrawEllipse(x, y, w, h);
 	}
@@ -107,26 +107,26 @@ void ofApp::update(){
 	ofPopStyle();
 	densityFbo.end(); 
 
-	// velocity field of 2D Perlin noise
+	// 2) velocity field of 2D Perlin noise -------------------------------------
 	float* data = velocityPixels.getData(); // get pointer to CPU array
 	for (int y = 0; y < flowHeight; y++) {
 		for (int x = 0; x < flowWidth; x++) {
 			int idx = (y * flowWidth + x) * 4; // iterate over every cell in grid (RGBA)
 			// X wind
-			data[idx + 0] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed);
-			// data[idx + 0] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed) * forceScale;
+			//data[idx + 0] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed);
+			data[idx + 0] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed) * forceScale;
 			// Y wind
-			data[idx + 1] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed + 100.0f);
-			// data[idx + 1] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed + 100.0f) * forceScale;
+			//. data[idx + 1] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed + 100.0);
+			data[idx + 1] = ofSignedNoise(x * noiseScale, y * noiseScale, t * noiseSpeed + 100.0) * forceScale;
 			// Z wind (unused)
-			data[idx + 2] = 0.0f;
+			data[idx + 2] = 0.0;
 			// alpha to 1.0
-			data[idx + 3] = 1.0f;
+			data[idx + 3] = 1.0;
 		}
 	}
-	velocityTex.loadData(velocityPixels); // move CPU wind grid to cpu texture
+	velocityTex.loadData(velocityPixels); // move CPU wind grid to gpu texture
 
-	// update fluid solver
+	// 3) -------- update fluid solver ----------------------------------
 	fluidFlow.addVelocity(velocityTex); // feed wind texture to solver
 	fluidFlow.addDensity(densityFbo.getTexture()); // feed color emitter to solver
 	fluidFlow.update(dt); // update simuilation state
@@ -134,10 +134,13 @@ void ofApp::update(){
 
 //--------------------------------------------------------------
 void ofApp::draw(){
-	ofClear( 0,0,0,0); // black backdrop
-//	ofClear(18, 12, 10, 255); //  dark umber backdrop?
+	//ofClear( 0,0,0,0); // black backdrop
+//	ofClear(18, 12, 10, 255); //  dark umber backdrop
+
+	//ofClear(12, 22, 36, 255);
+	ofClear(6, 14, 52, 255);
 	ofEnableBlendMode(OF_BLENDMODE_ALPHA);
-	// ofSetColor(255, 255, 255, 255);
+	ofSetColor(255, 255, 255, 255);
 	fluidFlow.draw(0, 0, windowWidth, windowHeight);
 }
 
