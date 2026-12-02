@@ -21,3 +21,7 @@ build/
 **/.vscode/
 obj/
 **/obj/
+
+# example folders
+example_extended/
+example_extended_average/
