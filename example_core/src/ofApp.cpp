@@ -90,16 +90,19 @@ void ofApp::update() {
 		const ofColor& c = palette[i % 7];
 		float streakScale = densityScale; // scaled by audio gain
 
+		// use audio level to stretch the shape/color if audio gain is over 30%
 		// choose only certain streaks (Every 7th) to brighten & narrow on loud peaks
-		if ((i % 7 == 0  || i % 3 == 0) && audio > 0.25) {
-			float peak = (audio - 0.35) / 0.65; // if audio gain passses 35%
+		if ((i % 7 == 0  || i % 3 == 0) && audio > 0.3) {
+			float peak = (audio - 0.3) / 0.65; // boost a bit
 			streakScale += peak * peak * 0.04; // sharp highlight without flooding 
-			h *= 0.4f;                           // thin ribbon
+			h *= 0.4f;                         // thin out the ribbon
 		}
 		ofSetColor(ofFloatColor((c.r / 255.0) * streakScale,
 		                        (c.g / 255.0) * streakScale,
 		                        (c.b / 255.0) * streakScale,
 		                        streakScale));
+
+		// Draw the shape!!							
 		ofDrawEllipse(x, y, w, h);
 	}
 
@@ -126,6 +129,7 @@ void ofApp::update() {
 	}
 	velocityTex.loadData(velocityPixels); // move CPU wind grid to gpu texture
 
+
 	// 3) -------- update fluid solver ----------------------------------
 	fluidFlow.addVelocity(velocityTex); // feed wind texture to solver
 	fluidFlow.addDensity(densityFbo.getTexture()); // feed color emitter to solver
@@ -135,8 +139,7 @@ void ofApp::update() {
 //--------------------------------------------------------------
 void ofApp::draw(){
 	//ofClear( 0,0,0,0); // black backdrop
-//	ofClear(18, 12, 10, 255); //  dark umber backdrop
-
+//	ofClear(18, 12, 10, 255); 
 	//ofClear(12, 22, 36, 255);
 	ofClear(6, 14, 52, 255);
 	ofEnableBlendMode(OF_BLENDMODE_ALPHA);
